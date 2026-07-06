@@ -1,0 +1,23 @@
+{
+  "id": "napoles-remote-productivity",
+  "name": "NAPOLES Remote Productivity",
+  "version": "1.0.0",
+  "description": "Plugin remoto de productividad para validar actualizaciones automaticas desde GitHub.",
+  "tools": [
+    {
+      "name": "Plantilla de mejora nueva",
+      "type": "insert_text",
+      "content": "# Mejora nueva NAPOLES\n\n## Proposito\nDefine que problema resuelve esta herramienta.\n\n## Flujo\n1. Entrada del usuario.\n2. Proceso automatico.\n3. Salida verificable.\n4. Registro en Data Tablet si aplica.\n\n## Prueba rapida\n- [ ] La herramienta abre sin error.\n- [ ] Produce una salida util.\n- [ ] Se puede actualizar desde GitHub.\n"
+    },
+    {
+      "name": "Abrir Update Center",
+      "type": "command",
+      "command": "update-center"
+    },
+    {
+      "name": "Abrir plugins",
+      "type": "command",
+      "command": "plugins"
+    }
+  ]
+}
