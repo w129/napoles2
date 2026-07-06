@@ -1,0 +1,8 @@
+{
+  "app": "NAPOLES",
+  "version": "2026.07.06.6",
+  "kind": "plugin",
+  "package_url": "https://raw.githubusercontent.com/w129/napoles2/main/plugins/napoles-remote-productivity/plugin.json",
+  "sha256": "",
+  "notes": "Plugin remoto inicial para comprobar actualizaciones automaticas desde GitHub sin descarga manual."
+}
